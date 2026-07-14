@@ -1,0 +1,6 @@
+android-env/
+whisper.cpp/models/*.bin
+whisper.cpp/build/
+whisper.cpp/examples/whisper.android/app/build/
+whisper.cpp/examples/whisper.android/.gradle/
+whisper.cpp/examples/whisper.android/local.properties
